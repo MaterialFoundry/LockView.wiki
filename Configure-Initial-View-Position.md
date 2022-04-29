@@ -16,5 +16,5 @@ This screen has the following values and buttons:
 By pressing the 'Cancel', 'Save', or 'Close' button, you'll return to the scene configuration. Only when the 'Save' button is pressed the initial view position on the scene configuration will be updated.
 Don't forget to save the scene configuration to have the new settings take effect. 
 
-
+![](https://github.com/CDeenen/LockView/raw/master/img/examples/SetInitialViewPosition.png)
 
