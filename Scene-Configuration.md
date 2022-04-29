@@ -28,3 +28,5 @@ All of these settings are only applied to the specific scene, and only to player
 
 **Note 1**: The 'Pan Lock', 'Zoom Lock' and 'Bounding Box' settings determine the initial settings. These are applied when a scene is loaded, or after closing the scene configuration screen. After that, you can enable or disable them by pressing the [control buttons](https://github.com/CDeenen/LockView/wiki/Control-Buttons).<br>
 **Note 2**: 'Horizontal Fit', 'Vertical Fit', 'Automatic Fit' and 'Physical Gridsize' are applied when a scene is loaded, or after closing the scene configuration screen. After that, the player can zoom and pan around (if Zoom Lock or Pan Lock are disabled)
+
+![](https://github.com/CDeenen/LockView/raw/master/img/examples/SceneSettings.png)
