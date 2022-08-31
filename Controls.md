@@ -44,3 +44,27 @@ If enabled, the GM can either control the view of all enabled users: pan by left
 Or control the view of individual users by dragging the icons next to each viewbox that appear when the 'Edit Viewbox' control button is pressed: Drag the upper-left icon to pan, drag the lower-right icon to zoom.<br>
             
 <img src="https://github.com/CDeenen/LockView/blob/master/img/examples/ViewBox.png?raw=true" align="center" HSPACE="5" VSPACE="5">
+
+<h1>Macro Control</h1>
+It is possible to control most of the module's functions through macros (or from other modules):<br>
+
+```js
+Hooks.call('setLockView',{
+  "panLock": [true/false/'toggle'],
+  "zoomLock": [true/false/'toggle'],
+  "boundingBox": [true/false/'toggle'],
+  "viewbox": [true/false/'toggle'],
+  "editViewbox": [true/false/'toggle']
+})
+```
+
+Each of the options (panLock, zoomLock, etc) are optional, and can be set to `true` to enable them, `false` to disable them and `'toggle'` to toggle them between enabled and disabled.<br>
+<br>
+For example, to disable `panLock` and toggle `zoomLock`:
+
+```js
+Hooks.call('setLockView',{
+  "panLock": false,
+  "zoomLock": 'toggle'
+})
+```
