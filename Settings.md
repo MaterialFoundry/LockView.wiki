@@ -8,7 +8,7 @@ You have the following options:
   <li><b>Control</b>: Allows the user to control enabled users (always enabled for the GM). This will give access to the control buttons (to enable/disable locks, view/edit viewboxes, etc)</li>
 </ul>
 
-Besides enabling control and viewbox for each specific user, you can also override this and enable them based on their user role.<br>
+Besides enabling these settings for each specific user, you can also override this and enable them based on their user role.<br>
 <hr>
 
 <ul>
