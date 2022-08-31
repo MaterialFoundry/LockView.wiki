@@ -32,6 +32,7 @@ These functions can be applied to selected connected users (must be set in the G
 * [Controls](https://github.com/CDeenen/LockView/wiki/Controls)
   * [Control Buttons](https://github.com/CDeenen/LockView/wiki/Controls#control-buttons)
   * [Viewbox](https://github.com/CDeenen/LockView/wiki/Controls#viewbox)
+  * [Macro Control](https://github.com/CDeenen/LockView/wiki/Controls#macro-control)
 
 ## Module Compatibility
 When 'Zoom Lock' or 'Pan Lock' are enabled, this module disables all zooming and/or panning functionality, regardless of who or what is requesting that zoom or pan. This means that, for example, modules that try to pan or zoom won't work. <br>
