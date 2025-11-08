@@ -1,3 +1,5 @@
+# <b>This wiki is outdated. Use [this](https://materialfoundry.github.io/LockView/) documentation for Lock View v2+.</b>
+
 # Moving the Player View by Specific Grid Spaces
 This macro will allow the GM to move the player view by a specified amount of grid spaces. There's 3 versions, one without using macro arguments, one with arguments for Foundry v10 and one with arguments for Foundry v11.<br>
 Using arguments can be useful since you'll only need to make 1 macro for any kind of move.
