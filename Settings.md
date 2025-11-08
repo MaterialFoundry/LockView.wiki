@@ -1,3 +1,5 @@
+# <b>This wiki is outdated. Use [this](https://materialfoundry.github.io/LockView/) documentation for Lock View v2+.</b>
+
 <h1>Module Settings</h1>
 <img src="https://github.com/CDeenen/LockView/blob/master/img/examples/ModuleSettings.png?raw=true" align="right" HSPACE="5" width="450">
 In the module settings, as a GM you will find a button to open the user configuration screen, where you can configure your users.<br>
