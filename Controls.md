@@ -1,3 +1,5 @@
+# <b>This wiki is outdated. Use [this](https://materialfoundry.github.io/LockView/) documentation for Lock View v2+.</b>
+
 <h1>Control Buttons</h1>
 <img src="https://github.com/CDeenen/LockView/blob/master/img/examples/ControlButtons.png?raw=true" align="right" HSPACE="5" width="50">
 On the left of the screen, there are new control buttons for the GM that display and toggle the current setting on the scene.<br>
