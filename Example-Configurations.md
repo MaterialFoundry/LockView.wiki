@@ -1,3 +1,5 @@
+# <b>This wiki is outdated. Use [this](https://materialfoundry.github.io/LockView/) documentation for Lock View v2+.</b>
+
 <h1>In-Person Play</h1>
 When using a horizontally mounted screen, for the purpose of playing with physical minis, you should do the following:<br>
 <br>
